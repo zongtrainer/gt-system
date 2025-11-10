@@ -1,0 +1,26 @@
+
+{
+  "db_loading" : {
+    "ip": "192.168.0.11",
+    "id": "mgt",
+    "password" : "aA!12345",
+    "db_name" : "mgt",
+    "table_name" : "part_name"
+  },
+  "db_booth" : {
+    "ip": "192.168.0.23",
+    "id": "mgt_ww",
+    "password" : "aA!12345",
+    "db_name" : "mgt_ww"
+  },
+  "connect" : {
+    "ip": "192.168.0.21",
+    "port" : 9999
+  },
+  "path" : {
+    "cur_path" : "/home/mgt-ww1/img/"
+  },
+  "robot" : {
+    "number" : 3
+  }
+}

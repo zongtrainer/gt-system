@@ -1,0 +1,13 @@
+
+{
+  "connect" : {
+    "ip": "192.168.0.101",
+    "port" : 9999
+  },
+  "path" : {
+    "cur_path" : "/home/mgt-pc1/img/"
+  },
+  "robot" : {
+    "number" : 1
+  }
+}
